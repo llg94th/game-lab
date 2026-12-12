@@ -104,6 +104,26 @@ Drag planks onto a wobbly rope bridge before the tiny travelers reach the gap. O
   <a href="https://llg94th.github.io/game-lab/videos/13-rope-bridge-rush-reel-01.mp4"><img src="previews/13-rope-bridge-rush-reel-01.gif" width="200" alt="Rope Bridge Rush video 01"></a>
 </p>
 
+## 10. Flipstack
+
+Every falling block is a magnet. Tap to flip its pole: opposites snap in, same poles shove the whole tower.
+
+[▶ Play it](https://llg94th.github.io/game-lab/games/09-magnet-stack/) · [source](games/09-magnet-stack/)
+
+<p>
+  <a href="https://llg94th.github.io/game-lab/videos/09-magnet-stack-reel-01.mp4"><img src="previews/09-magnet-stack-reel-01.gif" width="200" alt="Flipstack video 01"></a>
+</p>
+
+## 11. Domino Town
+
+A tiny block town built as one giant chain reaction. You get only 3 dominoes to topple everything.
+
+[▶ Play it](https://llg94th.github.io/game-lab/games/04-domino-town/) · [source](games/04-domino-town/)
+
+<p>
+  <a href="https://llg94th.github.io/game-lab/videos/04-domino-town-reel-01.mp4"><img src="previews/04-domino-town-reel-01.gif" width="200" alt="Domino Town video 01"></a>
+</p>
+
 ## Run locally
 
 Open any `games/<id>/index.html` in Chrome. To record a video: `cd games/_rec && npm i && node rec.mjs ../<id> reel` (needs FFmpeg on PATH or edit the path in `rec.mjs`).

@@ -1,0 +1,29 @@
+{
+  "name": "reel-01",
+  "seed": 7,
+  "fps": 30,
+  "music": "arcade",
+  "musicGain": 0.26,
+  "sfxGain": 0.55,
+  "proto": "PROTOTYPE #11",
+  "accent": "#FFB547",
+  "segments": [
+    { "from": 64.4, "to": 67.2, "note": "hook: level 3 finale, last tower smashes the last houses, 99% -> 100%" },
+    { "from": 2.6, "to": 6.6, "note": "rule: bot places 3 dominoes in the gaps and hits PUSH" },
+    { "from": 9.0, "to": 12.9, "note": "level 1 first try: one domino side-on, STUCK, CHAIN BROKE 60%" },
+    { "from": 21.0, "to": 29.0, "speed": 2, "note": "level 1 retry, chain runs to 100%" },
+    { "from": 40.0, "to": 44.5, "speed": 1.5, "note": "level 2 park: chain splits, balls roll into houses" },
+    { "from": 55.0, "to": 63.0, "speed": 2, "note": "level 3 downtown: tower falls across the street" },
+    { "from": 67.6, "to": 69.2, "note": "100% TOWN DOWN result" },
+    { "from": 49.3, "to": 53.9, "note": "CTA over calm level 3 planning" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 2.75, "lines": ["DOMINO TOWN", "3 DOMINOES. 1 PUSH."], "y": 1575, "size": 84, "accent": 0, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 2.85, "t1": 6.75, "lines": ["FILL THE GAPS WITH ONLY 3"], "y": 405, "size": 58, "accent": 0, "bg": "rgba(0,0,0,0.55)" },
+    { "t0": 6.85, "t1": 10.65, "lines": ["ONE BAD ANGLE...", "THE CHAIN DIES"], "y": 1575, "size": 80, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 10.75, "t1": 14.65, "lines": ["FIX IT. PUSH AGAIN.", "WATCH IT GO"], "y": 1575, "size": 80, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 14.75, "t1": 17.65, "lines": ["BALLS ROLL,", "HOUSES CRASH"], "y": 1575, "size": 84, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 17.75, "t1": 21.6, "lines": ["TOWERS FALL", "ACROSS THE STREET"], "y": 1575, "size": 80, "accent": 0, "bg": "rgba(0,0,0,0.45)" }
+  ],
+  "cta": { "t0": 23.3, "sub": "Original prototype, made from scratch in code" }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "reel-01",
+  "seed": 21,
+  "fps": 30,
+  "music": "arcade",
+  "musicGain": 0.28,
+  "sfxGain": 0.55,
+  "proto": "PROTOTYPE #10",
+  "accent": "#7CF2FF",
+  "segments": [
+    { "from": 33.6, "to": 36.8, "note": "hook: 18-block tower, repel flip shoves it, whole tower collapses" },
+    { "from": 0.9, "to": 5.6, "note": "rule: first blocks snap in with attract" },
+    { "from": 7.6, "to": 10.6, "note": "height 4: repel push makes the tower sway" },
+    { "from": 14.6, "to": 17.4, "note": "height 8: perfect streak, then a repel shove" },
+    { "from": 26.6, "to": 31.0, "note": "height 15: same-pole slam, tower wobbles but survives" },
+    { "from": 43.0, "to": 47.5, "note": "CTA over calm round 2 stacking" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 3.1, "lines": ["FLIPSTACK", "ONE WRONG FLIP..."], "y": 480, "size": 96, "accent": 0, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 3.3, "t1": 7.8, "lines": ["TAP TO FLIP", "THE MAGNET"], "y": 480, "size": 86, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 8.0, "t1": 10.8, "lines": ["SAME POLE?", "IT SHOVES THE TOWER"], "y": 480, "size": 80, "accent": 0, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 11.0, "t1": 13.6, "lines": ["OPPOSITE POLE?", "IT SNAPS IN"], "y": 480, "size": 80, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 13.8, "t1": 17.9, "lines": ["15 BLOCKS UP...", "EVERYTHING WOBBLES"], "y": 480, "size": 80, "accent": 1, "bg": "rgba(0,0,0,0.45)" }
+  ],
+  "cta": { "t0": 18.4, "sub": "Original prototype, made from scratch in code" }
+}
