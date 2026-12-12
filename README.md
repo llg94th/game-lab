@@ -6,6 +6,10 @@ Small original game ideas, each built from scratch as a playable HTML5 Canvas pr
 - Everything (graphics, sound, music) is generated in code. No third-party assets. See [games/CREDITS.md](games/CREDITS.md).
 - Videos are recorded deterministically with Playwright + FFmpeg (`games/_rec/`), 1080x1920.
 
+## Get the app
+
+Game Lab for Android: download every game once and play offline. Get the APK from the [latest release](https://github.com/llg94th/game-lab/releases/latest) (iOS: build from [app/](app/), see [app/README.md](app/README.md)).
+
 Click a preview to watch the full video.
 
 ## 1. One-Line Defense
@@ -142,6 +146,26 @@ A dead grey valley, 3 springs and a shovel. Water finds its own way and the wild
 
 <p>
   <a href="https://llg94th.github.io/game-lab/videos/20-rewild-reel-01.mp4"><img src="previews/20-rewild-reel-01.gif" width="200" alt="Rillbloom video 01"></a>
+</p>
+
+## 14. Loamhold
+
+It starts with 1 ant. Plan the rooms, the colony digs them out, and the numbers explode into a whole tunnel city.
+
+[▶ Play it](https://llg94th.github.io/game-lab/games/21-tiny-colony/) · [source](games/21-tiny-colony/)
+
+<p>
+  <a href="https://llg94th.github.io/game-lab/videos/21-tiny-colony-reel-01.mp4"><img src="previews/21-tiny-colony-reel-01.gif" width="200" alt="Loamhold video 01"></a>
+</p>
+
+## 15. Gloamtoll
+
+Monsters only show up in your lantern light. Your oil is your life, and it is running out.
+
+[▶ Play it](https://llg94th.github.io/game-lab/games/22-hollow-bell/) · [source](games/22-hollow-bell/)
+
+<p>
+  <a href="https://llg94th.github.io/game-lab/videos/22-hollow-bell-reel-01.mp4"><img src="previews/22-hollow-bell-reel-01.gif" width="200" alt="Gloamtoll video 01"></a>
 </p>
 
 ## Run locally

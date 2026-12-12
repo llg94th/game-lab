@@ -1,0 +1,140 @@
+{
+  "name": "reel-01",
+  "seed": 7,
+  "fps": 30,
+  "music": null,
+  "sfxGain": 0.55,
+  "proto": "PROTOTYPE #15",
+  "accent": "#FFB347",
+  "segments": [
+    {
+      "seed": 1007,
+      "from": 1.15,
+      "to": 1.95,
+      "note": "hook: eyes in the fog, the wraith winds up"
+    },
+    {
+      "seed": 1007,
+      "from": 1.95,
+      "to": 2.65,
+      "speed": 0.5,
+      "flash": false,
+      "note": "hook: lunge, counter slash with hit-stop, ember dissolve (half speed)"
+    },
+    {
+      "from": 9.4,
+      "to": 13.4,
+      "note": "fighting in the dark, two lunge counter-kills, oil motes fly to the lantern"
+    },
+    {
+      "from": 23,
+      "to": 26,
+      "note": "first bell shrine: ring, 3 relic cards, bot picks Wider Light"
+    },
+    {
+      "from": 42.6,
+      "to": 45.8,
+      "note": "the gloam thickens: oil drops toward 20%, light shrinking, OIL LOW blinking"
+    },
+    {
+      "from": 51.4,
+      "to": 55.3,
+      "note": "Bell-Golem rises out of the dark, reveal, first slam"
+    },
+    {
+      "from": 67.6,
+      "to": 71,
+      "note": "boss climax: burning blade hits, last slam dodged, killing blow"
+    },
+    {
+      "from": 71,
+      "to": 73.9,
+      "flash": false,
+      "note": "win: THE BELL FALLS SILENT"
+    },
+    {
+      "from": 3.4,
+      "to": 6.9,
+      "note": "CTA over calm early play"
+    }
+  ],
+  "texts": [
+    {
+      "t0": 0.05,
+      "t1": 2.15,
+      "lines": [
+        "THEY ONLY SHOW",
+        "IN THE LIGHT"
+      ],
+      "y": 540,
+      "size": 80,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    },
+    {
+      "t0": 2.3,
+      "t1": 6.1,
+      "lines": [
+        "YOUR LANTERN",
+        "IS YOUR LIFE"
+      ],
+      "y": 540,
+      "size": 84,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    },
+    {
+      "t0": 6.3,
+      "t1": 9.1,
+      "lines": [
+        "RING THE BELL,",
+        "PICK A RELIC"
+      ],
+      "y": 540,
+      "size": 82,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    },
+    {
+      "t0": 9.3,
+      "t1": 12.3,
+      "lines": [
+        "BUT THE OIL",
+        "RUNS OUT..."
+      ],
+      "y": 540,
+      "size": 84,
+      "accent": 1,
+      "color": "#fff",
+      "bg": "rgba(40,0,10,0.6)"
+    },
+    {
+      "t0": 12.5,
+      "t1": 16.2,
+      "lines": [
+        "AND THEN",
+        "IT WAKES UP"
+      ],
+      "y": 540,
+      "size": 84,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    },
+    {
+      "t0": 16.4,
+      "t1": 19.6,
+      "lines": [
+        "60 SECONDS.",
+        "ONE LANTERN."
+      ],
+      "y": 540,
+      "size": 84,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    }
+  ],
+  "cta": {
+    "t0": 22.65,
+    "sub": "PROTOTYPE #15 · made from scratch in code"
+  }
+}

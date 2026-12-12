@@ -2,3 +2,5 @@ node_modules/
 out/
 frames/
 *.log
+app/build/
+app/.dart_tool/

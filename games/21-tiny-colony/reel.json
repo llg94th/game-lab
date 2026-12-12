@@ -1,0 +1,125 @@
+{
+  "name": "reel-01",
+  "seed": 7,
+  "fps": 30,
+  "music": "chill",
+  "musicGain": 0.3,
+  "sfxGain": 0.6,
+  "proto": "PROTOTYPE #14",
+  "accent": "#FFC75A",
+  "segments": [
+    {
+      "seed": 150007,
+      "from": 150,
+      "to": 152.3,
+      "note": "hook: split 1 ANT (day one) | 1,3xx ANTS tunnel city, divider sweeps away"
+    },
+    {
+      "from": 0.5,
+      "to": 3,
+      "note": "the start: one ant, the queen; cursor picks NURSERY and taps the soil"
+    },
+    {
+      "from": 3,
+      "to": 20,
+      "speed": 5,
+      "note": "first tunnel dug to the blueprint, NURSERY READY"
+    },
+    {
+      "from": 24,
+      "to": 47,
+      "speed": 6,
+      "note": "upgrades (speed, load), pantry + fungus garden placed and built"
+    },
+    {
+      "from": 51.5,
+      "to": 58,
+      "speed": 2.5,
+      "note": "RAINSTORM: water floods the upper tunnels"
+    },
+    {
+      "from": 63.8,
+      "to": 74.6,
+      "speed": 3.6,
+      "note": "BEETLE ATTACK: burrows in from the side, soldiers swarm it, BEETLE DEFEATED"
+    },
+    {
+      "from": 74.6,
+      "to": 122,
+      "speed": 12,
+      "note": "timelapse: water + crystals, 250 -> 500 -> 1,000 ANTS, the network fills the screen"
+    },
+    {
+      "from": 150,
+      "to": 155,
+      "flash": false,
+      "note": "CTA over the massive colony"
+    }
+  ],
+  "texts": [
+    {
+      "t0": 0.05,
+      "t1": 2.25,
+      "lines": [
+        "ONE ANT...",
+        "...BUILT A CITY"
+      ],
+      "y": 1380,
+      "size": 84,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    },
+    {
+      "t0": 2.4,
+      "t1": 4.75,
+      "lines": [
+        "IT STARTS",
+        "WITH 1 ANT"
+      ],
+      "y": 1380,
+      "size": 84,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    },
+    {
+      "t0": 4.85,
+      "t1": 8.15,
+      "lines": [
+        "TAP TO PLAN A ROOM",
+        "ANTS DIG IT OUT"
+      ],
+      "y": 1380,
+      "size": 76,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    },
+    {
+      "t0": 8.25,
+      "t1": 11.95,
+      "lines": [
+        "UPGRADE",
+        "AND EXPAND"
+      ],
+      "y": 1380,
+      "size": 84,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    },
+    {
+      "t0": 17.7,
+      "t1": 21.4,
+      "lines": [
+        "AND THEN THE",
+        "NUMBERS EXPLODE"
+      ],
+      "y": 1380,
+      "size": 80,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    }
+  ],
+  "cta": {
+    "t0": 21.6,
+    "sub": "Original prototype, made from scratch in code"
+  }
+}

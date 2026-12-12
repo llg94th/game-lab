@@ -1,0 +1,105 @@
+# Game Lab app CI. Lives in lam-phim at channels/facebook-gamedemo/app/.github/workflows/app.yml;
+# publish.mjs copies it to the game-lab repo as .github/workflows/app.yml (app source in app/).
+#  - every push touching app/** (and manual runs): analyze, test, Android APKs + unsigned iOS build as artifacts
+#  - pushing a tag `app-v*` also attaches the APKs to a GitHub Release (the README links releases/latest)
+# Optional secrets for a stable Android signing key (otherwise each CI run signs with a throwaway debug key,
+# so users must uninstall before installing a newer APK):
+#   ANDROID_KEYSTORE_BASE64, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD
+name: App
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['app/**', '.github/workflows/app.yml', 'catalog.json']
+    tags: ['app-v*']
+
+env:
+  FLUTTER_VERSION: '3.35.5'
+
+defaults:
+  run:
+    working-directory: app
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test # includes the real-pack test against ../catalog.json + ../packs
+      - name: Signing key (optional)
+        env:
+          KS: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KS" ]; then
+            echo "$KS" | base64 -d > android/app/upload.jks
+            printf 'storeFile=upload.jks\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' "$KS_PASS" "$KEY_ALIAS" "$KEY_PASS" > android/key.properties
+          else
+            echo "No signing secrets: APKs are signed with a debug key."
+          fi
+      - run: flutter build apk --release --split-per-abi
+      - run: flutter build apk --release
+      - name: Collect APKs
+        run: |
+          mkdir -p dist
+          cd build/app/outputs/flutter-apk
+          cp app-release.apk ../../../../dist/game-lab.apk
+          for a in armeabi-v7a arm64-v8a x86_64; do cp app-$a-release.apk ../../../../dist/game-lab-$a.apk; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-apk
+          path: app/dist/*.apk
+
+  ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter build ios --release --no-codesign
+      - name: Package unsigned IPA (sign before installing, see app/README.md)
+        run: |
+          mkdir -p dist/Payload
+          cp -R build/ios/iphoneos/Runner.app dist/Payload/
+          cd dist && zip -qry game-lab-unsigned.ipa Payload && rm -rf Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios-unsigned
+          path: app/dist/game-lab-unsigned.ipa
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/app-v')
+    needs: [android, ios]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: Game Lab ${{ github.ref_name }}
+          files: dist/*
