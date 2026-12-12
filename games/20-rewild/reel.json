@@ -1,0 +1,118 @@
+{
+  "name": "reel-01",
+  "seed": 11,
+  "fps": 30,
+  "music": "ambient",
+  "musicGain": 0.32,
+  "sfxGain": 0.6,
+  "proto": "PROTOTYPE #13",
+  "accent": "#9BE870",
+  "segments": [
+    {
+      "seed": 1011,
+      "from": 0,
+      "to": 2.1,
+      "note": "hook: before/after split, divider sweeps to the lush valley"
+    },
+    {
+      "from": 0.4,
+      "to": 4,
+      "note": "dead grey valley, bot taps 3 springs"
+    },
+    {
+      "from": 4,
+      "to": 13.6,
+      "speed": 2.5,
+      "note": "water runs downhill, lake pools, green spreads, birds + deer"
+    },
+    {
+      "from": 13.6,
+      "to": 19.6,
+      "speed": 1.5,
+      "note": "dry corner: bot digs a channel through the ridge, water rushes in"
+    },
+    {
+      "from": 19.5,
+      "to": 34,
+      "speed": 3,
+      "note": "forest grows, butterflies, herd arrives"
+    },
+    {
+      "from": 40.2,
+      "to": 45.4,
+      "note": "life hits 100%, VALLEY IN BLOOM, full lush reveal"
+    },
+    {
+      "from": 47,
+      "to": 51.4,
+      "flash": false,
+      "note": "CTA over the lush valley"
+    }
+  ],
+  "texts": [
+    {
+      "t0": 0.05,
+      "t1": 2.05,
+      "lines": [
+        "FROM DUST...",
+        "...TO PARADISE"
+      ],
+      "y": 1500,
+      "size": 88,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.45)"
+    },
+    {
+      "t0": 2.2,
+      "t1": 5.6,
+      "lines": [
+        "A DEAD VALLEY",
+        "3 SPRINGS"
+      ],
+      "y": 1500,
+      "size": 84,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.45)"
+    },
+    {
+      "t0": 5.8,
+      "t1": 9.4,
+      "lines": [
+        "WATER FINDS",
+        "ITS OWN WAY"
+      ],
+      "y": 1500,
+      "size": 84,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.45)"
+    },
+    {
+      "t0": 9.65,
+      "t1": 13.4,
+      "lines": [
+        "DRY CORNER?",
+        "DIG A CHANNEL"
+      ],
+      "y": 1500,
+      "size": 84,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.45)"
+    },
+    {
+      "t0": 13.65,
+      "t1": 18.2,
+      "lines": [
+        "AND THE WILD",
+        "COMES BACK"
+      ],
+      "y": 1500,
+      "size": 84,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.45)"
+    }
+  ],
+  "cta": {
+    "t0": 23.7,
+    "sub": "Original prototype, made from scratch in code"
+  }
+}

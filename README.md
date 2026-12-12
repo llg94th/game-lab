@@ -124,6 +124,26 @@ A tiny block town built as one giant chain reaction. You get only 3 dominoes to 
   <a href="https://llg94th.github.io/game-lab/videos/04-domino-town-reel-01.mp4"><img src="previews/04-domino-town-reel-01.gif" width="200" alt="Domino Town video 01"></a>
 </p>
 
+## 12. Swarm Lighthouse
+
+One lighthouse vs hundreds of glowing sea monsters. Level up, pick a power, until the beam splits into a prism.
+
+[▶ Play it](https://llg94th.github.io/game-lab/games/18-swarm-lighthouse/) · [source](games/18-swarm-lighthouse/)
+
+<p>
+  <a href="https://llg94th.github.io/game-lab/videos/18-swarm-lighthouse-reel-01.mp4"><img src="previews/18-swarm-lighthouse-reel-01.gif" width="200" alt="Swarm Lighthouse video 01"></a>
+</p>
+
+## 13. Rillbloom
+
+A dead grey valley, 3 springs and a shovel. Water finds its own way and the wild comes back.
+
+[▶ Play it](https://llg94th.github.io/game-lab/games/20-rewild/) · [source](games/20-rewild/)
+
+<p>
+  <a href="https://llg94th.github.io/game-lab/videos/20-rewild-reel-01.mp4"><img src="previews/20-rewild-reel-01.gif" width="200" alt="Rillbloom video 01"></a>
+</p>
+
 ## Run locally
 
 Open any `games/<id>/index.html` in Chrome. To record a video: `cd games/_rec && npm i && node rec.mjs ../<id> reel` (needs FFmpeg on PATH or edit the path in `rec.mjs`).

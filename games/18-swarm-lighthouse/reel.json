@@ -1,0 +1,126 @@
+{
+  "name": "reel-01",
+  "seed": 7,
+  "fps": 30,
+  "music": "arcade",
+  "musicGain": 0.26,
+  "sfxGain": 0.6,
+  "proto": "PROTOTYPE #12",
+  "accent": "#FFC36B",
+  "segments": [
+    {
+      "from": 155,
+      "to": 157.15,
+      "note": "hook: 2:00, prism x2 + twin beams shredding a ~650-creature surge"
+    },
+    {
+      "from": 2,
+      "to": 5.5,
+      "note": "minute 1: one beam, a handful of jellies, drag hint"
+    },
+    {
+      "from": 14.1,
+      "to": 16.5,
+      "note": "first level up: 3 cards, bot picks Pulse Nova"
+    },
+    {
+      "from": 35.4,
+      "to": 39.8,
+      "note": "escalation: the swarm surges from every edge"
+    },
+    {
+      "from": 45.5,
+      "to": 47.3,
+      "note": "level up: Prism Split"
+    },
+    {
+      "from": 59.5,
+      "to": 64.6,
+      "note": "near death: rock at 15-20 HP for seconds, emergency Pulse Nova at 62.0 clears the ring"
+    },
+    {
+      "from": 81.4,
+      "to": 85.4,
+      "note": "CTA over steady mid-game"
+    }
+  ],
+  "texts": [
+    {
+      "t0": 0.05,
+      "t1": 2.1,
+      "lines": [
+        "HUNDREDS OF MONSTERS",
+        "VS ONE LIGHTHOUSE"
+      ],
+      "y": 1400,
+      "size": 84,
+      "accent": 0,
+      "bg": "rgba(0,0,0,0.5)"
+    },
+    {
+      "t0": 2.25,
+      "t1": 5.6,
+      "lines": [
+        "MINUTE 1:",
+        "JUST A LITTLE LIGHT"
+      ],
+      "y": 560,
+      "size": 80,
+      "accent": 0,
+      "bg": "rgba(0,0,0,0.5)"
+    },
+    {
+      "t0": 5.75,
+      "t1": 8,
+      "lines": [
+        "EVERY LEVEL",
+        "PICK A POWER"
+      ],
+      "y": 1400,
+      "size": 80,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    },
+    {
+      "t0": 8.15,
+      "t1": 12.4,
+      "lines": [
+        "THEN THE SWARM",
+        "GETS BIGGER"
+      ],
+      "y": 1400,
+      "size": 82,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    },
+    {
+      "t0": 14.35,
+      "t1": 16.6,
+      "lines": [
+        "THE ROCK IS",
+        "ALMOST GONE..."
+      ],
+      "y": 1400,
+      "size": 82,
+      "accent": 1,
+      "color": "#fff",
+      "bg": "rgba(60,0,10,0.6)"
+    },
+    {
+      "t0": 16.75,
+      "t1": 19.3,
+      "lines": [
+        "ONE BLAST",
+        "SAVES THE ROCK!"
+      ],
+      "y": 1400,
+      "size": 88,
+      "accent": 1,
+      "bg": "rgba(0,0,0,0.5)"
+    }
+  ],
+  "cta": {
+    "t0": 19.45,
+    "sub": "PROTOTYPE #12 · made from scratch in code"
+  }
+}
