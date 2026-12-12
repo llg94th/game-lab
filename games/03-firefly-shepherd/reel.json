@@ -1,0 +1,28 @@
+{
+  "name": "reel-01",
+  "seed": 7,
+  "fps": 30,
+  "music": "ambient",
+  "musicGain": 0.4,
+  "sfxGain": 0.8,
+  "proto": "PROTOTYPE #03",
+  "accent": "#FFD23F",
+  "segments": [
+    { "from": 20.4, "to": 23.4, "note": "hook: lantern lit with 66 fireflies, then a web takes 20" },
+    { "from": 0.3, "to": 6.0, "note": "rule: gather stray fireflies" },
+    { "from": 6.0, "to": 8.8, "note": "first lantern + web losses" },
+    { "from": 10.6, "to": 14.2, "note": "spider + wind" },
+    { "from": 15.5, "to": 18.5, "note": "spider, webs" },
+    { "from": 23.4, "to": 25.6, "note": "reach the moon gate" },
+    { "from": 25.6, "to": 29.6, "note": "CTA over the win swirl" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 3.0, "lines": ["EVERY LIGHT", "IS A LIFE."], "y": 1330, "size": 110, "accent": 1, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 3.1, "t1": 5.9, "lines": ["FIREFLY SHEPHERD", "Lead the swarm home"], "y": 1330, "size": 84, "accent": 0, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 6.0, "t1": 8.6, "lines": ["The fireflies you keep", "are your health"], "y": 1330, "size": 64, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 8.8, "t1": 11.4, "lines": ["WEBS..."], "y": 1330, "size": 110, "color": "#ff9a9a", "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 11.6, "t1": 15.0, "lines": ["SPIDERS. WIND."], "y": 1330, "size": 100, "color": "#ff9a9a", "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 15.2, "t1": 18.0, "lines": ["HOW MANY", "CAN YOU SAVE?"], "y": 1330, "size": 96, "accent": 1, "bg": "rgba(0,0,0,0.35)" }
+  ],
+  "cta": { "t0": 20.4, "sub": "Original prototype, made from scratch in code" }
+}

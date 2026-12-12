@@ -1,0 +1,20 @@
+{
+  "name": "reel-03", "seed": 4600, "fps": 30, "music": "chill", "musicGain": 0.34, "sfxGain": 0.8,
+  "proto": "PROTOTYPE #02", "accent": "#FFD23F",
+  "segments": [
+    { "from": 11.4, "to": 13.6, "note": "hook: attempt 1 ends in TOO MUCH SPILL" },
+    { "from": 0.5, "to": 4.0, "note": "attempt 1: ramps drawn the wrong way" },
+    { "from": 6.0, "to": 9.5, "note": "spill meter climbing" },
+    { "from": 15.4, "to": 19.4, "note": "attempt 2: ramps flipped" },
+    { "from": 20.4, "to": 22.7, "speed": 0.5, "note": "slow motion: all four jars FULL" },
+    { "seed": 4007, "from": 2.0, "to": 6.5, "note": "CTA over level 4 pouring" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 2.2, "lines": ["ATTEMPT 1:", "DISASTER."], "y": 600, "size": 110, "color": "#ff5a6e", "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 2.3, "t1": 5.6, "lines": ["SAND FUNNEL", "Level 4, first try..."], "y": 600, "size": 80, "accent": 0, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 5.8, "t1": 9.1, "lines": ["SAND IS FALLING", "BETWEEN THE JARS"], "y": 600, "size": 80, "color": "#ff9a9a", "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 9.3, "t1": 13.1, "lines": ["ATTEMPT 2:", "FLIP THE RAMPS"], "y": 600, "size": 96, "accent": 1, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 13.3, "t1": 15.8, "lines": ["BEFORE / AFTER"], "y": 600, "size": 96, "accent": 0, "bg": "rgba(0,0,0,0.35)" }
+  ],
+  "cta": { "t0": 17.9, "sub": "Original prototype, made from scratch in code" }
+}

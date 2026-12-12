@@ -1,0 +1,22 @@
+{
+  "name": "reel-03", "seed": 31, "fps": 30, "music": "arcade", "musicGain": 0.28, "sfxGain": 0.5,
+  "proto": "PROTOTYPE #01", "accent": "#FFD23F",
+  "segments": [
+    { "from": 13.4, "to": 16.0, "note": "hook: last HP lost, BASE LOST" },
+    { "from": 2.0, "to": 7.5, "note": "attempt 1: the line + x21 chain" },
+    { "from": 10.0, "to": 14.0, "note": "monsters slip past the line" },
+    { "from": 19.5, "to": 25.5, "note": "attempt 2: better line, chain 34" },
+    { "from": 53.0, "to": 56.5, "note": "wave 3 chain 71" },
+    { "from": 26.5, "to": 31.0, "note": "CTA over calm wave 1" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 2.6, "lines": ["MY WORST LINE", "EVER."], "y": 1250, "size": 110, "color": "#ff5a6e", "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 2.7, "t1": 5.4, "lines": ["ONE-LINE DEFENSE", "1 line per wave"], "y": 1250, "size": 84, "accent": 0, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 5.5, "t1": 8.0, "lines": ["LOOKS GREAT..."], "y": 1250, "size": 100, "accent": 0, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 8.2, "t1": 12.4, "lines": ["...BUT THEY", "GO AROUND IT"], "y": 1250, "size": 96, "color": "#ff5a6e", "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 12.7, "t1": 15.5, "lines": ["ATTEMPT 2"], "y": 1250, "size": 110, "accent": 0, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 15.6, "t1": 18.4, "lines": ["SAME WAVE.", "BETTER LINE."], "y": 1250, "size": 96, "accent": 1, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 18.7, "t1": 22.0, "lines": ["WAVE 3:", "71 CHAIN"], "y": 1250, "size": 100, "accent": 1, "bg": "rgba(0,0,0,0.35)" }
+  ],
+  "cta": { "t0": 22.2, "sub": "Original prototype, made from scratch in code" }
+}

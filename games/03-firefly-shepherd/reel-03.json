@@ -1,0 +1,22 @@
+{
+  "name": "reel-03", "seed": 3011, "fps": 30, "music": "ambient", "musicGain": 0.4, "sfxGain": 0.8,
+  "proto": "PROTOTYPE #03", "accent": "#FFD23F",
+  "segments": [
+    { "from": 17.6, "to": 20.4, "note": "hook: night 3, only 13 reach the gate" },
+    { "seed": 7, "from": 0.3, "to": 4.5, "note": "night 1: calm start" },
+    { "seed": 7, "from": 21.5, "to": 24.8, "note": "night 1: 47 saved" },
+    { "from": 0.3, "to": 4.0, "note": "night 3 start" },
+    { "from": 4.0, "to": 8.0, "note": "night 3 webs" },
+    { "from": 9.5, "to": 13.5, "note": "night 3 spiders + wind" },
+    { "from": 20.4, "to": 24.9, "note": "CTA over the night 3 win swirl" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 2.8, "lines": ["NIGHT 3:", "ONLY 13 MADE IT"], "y": 1330, "size": 100, "color": "#ff9a9a", "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 2.9, "t1": 6.9, "lines": ["FIREFLY SHEPHERD", "Night 1 vs night 3"], "y": 1330, "size": 84, "accent": 0, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 7.1, "t1": 10.2, "lines": ["NIGHT 1:", "47 SAVED"], "y": 1330, "size": 100, "accent": 1, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 10.4, "t1": 13.9, "lines": ["NIGHT 3..."], "y": 1330, "size": 110, "color": "#ff9a9a", "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 14.1, "t1": 17.9, "lines": ["WEBS EVERYWHERE"], "y": 1330, "size": 96, "color": "#ff9a9a", "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 18.1, "t1": 21.7, "lines": ["SPIDERS. WIND.", "NO MERCY."], "y": 1330, "size": 96, "color": "#ff9a9a", "bg": "rgba(0,0,0,0.35)" }
+  ],
+  "cta": { "t0": 21.8, "sub": "Original prototype, made from scratch in code" }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "reel-01",
+  "seed": 7,
+  "fps": 30,
+  "music": "arcade",
+  "musicGain": 0.28,
+  "sfxGain": 0.5,
+  "proto": "PROTOTYPE #01",
+  "accent": "#FFD23F",
+  "segments": [
+    { "from": 63.2, "to": 66.0, "note": "hook: wave 5, 93-chain" },
+    { "from": 0.8, "to": 7.6, "note": "rule: bot draws the line, first chain" },
+    { "from": 19.6, "to": 23.0, "note": "wave 2 chain 46" },
+    { "from": 26.5, "to": 30.0, "note": "leak: 5 HP -> 1 HP" },
+    { "from": 36.0, "to": 38.8, "note": "wave 3 chain 54 on 1 HP" },
+    { "from": 55.5, "to": 58.5, "note": "wave 4 chain 62" },
+    { "from": 66.0, "to": 70.5, "note": "CTA over live gameplay" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 2.8, "lines": ["YOU GET", "ONE LINE."], "y": 1250, "size": 120, "accent": 1, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 2.9, "t1": 5.6, "lines": ["ONE-LINE DEFENSE", "Draw 1 line per wave"], "y": 1250, "size": 84, "accent": 0, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 5.7, "t1": 9.5, "lines": ["BOUNCED MONSTERS", "BECOME BOMBS"], "y": 1250, "size": 84, "accent": 1, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 15.0, "t1": 16.5, "lines": ["1 HP LEFT..."], "y": 1250, "size": 110, "color": "#ff5a6e", "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 19.4, "t1": 22.2, "lines": ["HOW BIG CAN", "THE CHAIN GET?"], "y": 1250, "size": 90, "accent": 1, "bg": "rgba(0,0,0,0.35)" }
+  ],
+  "cta": { "t0": 22.4, "sub": "Original prototype, made from scratch in code" }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "reel-01",
+  "seed": 7,
+  "fps": 30,
+  "music": "arcade",
+  "musicGain": 0.28,
+  "sfxGain": 0.5,
+  "proto": "PROTOTYPE #04",
+  "accent": "#FFD23F",
+  "segments": [
+    { "from": 73.4, "to": 75.8, "note": "hook: level 9 retry, 11-crystal chain" },
+    { "from": 0.3, "to": 3.0, "note": "rule: level 1, bot turns the prism" },
+    { "from": 13.8, "to": 17.2, "note": "level 3, cleared with 0.25 s left" },
+    { "from": 34.0, "to": 36.6, "note": "level 6, chain 9" },
+    { "from": 62.6, "to": 65.8, "note": "level 9 fail: out of light" },
+    { "from": 82.0, "to": 85.8, "note": "level 10, cleared with 0.02 s left" },
+    { "from": 56.0, "to": 60.2, "note": "CTA over level 9 (calm, no game text)" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 2.4, "lines": ["PRISM BURST", "11-CRYSTAL CHAIN!"], "y": 480, "size": 100, "accent": 0, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 2.5, "t1": 5.1, "lines": ["TAP TO TURN PRISMS", "SPLIT THE LIGHT"], "y": 480, "size": 80, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 5.2, "t1": 8.4, "lines": ["RIGHT COLOR", "SHATTERS CRYSTALS"], "y": 480, "size": 84, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 8.5, "t1": 11.0, "lines": ["EVERY CRYSTAL", "FIRES NEW BEAMS"], "y": 480, "size": 84, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 11.2, "t1": 13.0, "lines": ["3 LIGHTS.", "NOT ENOUGH TIME..."], "y": 480, "size": 84, "accent": 1, "color": "#fff", "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 14.4, "t1": 17.0, "lines": ["LEVEL 10", "BEAT THE CLOCK"], "y": 480, "size": 90, "accent": 1, "bg": "rgba(0,0,0,0.45)" }
+  ],
+  "cta": { "t0": 18.4, "sub": "Original prototype, made from scratch in code" }
+}

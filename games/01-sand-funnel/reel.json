@@ -1,0 +1,26 @@
+{
+  "name": "reel-01",
+  "seed": 7,
+  "fps": 30,
+  "music": "chill",
+  "musicGain": 0.34,
+  "sfxGain": 0.8,
+  "proto": "PROTOTYPE #02",
+  "accent": "#FFD23F",
+  "segments": [
+    { "from": 20.6, "to": 23.6, "note": "hook: pink jar FULL, cyan filling" },
+    { "from": 0.9, "to": 7.0, "note": "rule: level 1, bot draws the ramp" },
+    { "from": 10.2, "to": 12.8, "note": "level 1 clear" },
+    { "from": 15.4, "to": 19.0, "note": "level 2: two ramps, spill rising" },
+    { "from": 27.0, "to": 33.4, "note": "level 3: three colours" },
+    { "from": 33.4, "to": 35.6, "speed": 0.5, "note": "CTA over level-3 clear in slow motion" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 3.0, "lines": ["SORT THE SAND.", "DON'T SPILL IT."], "y": 600, "size": 100, "accent": 1, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 3.1, "t1": 6.0, "lines": ["SAND FUNNEL", "Draw ramps. Fill the jars."], "y": 600, "size": 80, "accent": 0, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 6.1, "t1": 9.0, "lines": ["EVERY COLOR", "HAS ITS OWN JAR"], "y": 600, "size": 84, "accent": 1, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 11.8, "t1": 15.2, "lines": ["TWO STREAMS.", "TWO RAMPS."], "y": 600, "size": 90, "accent": 1, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 15.4, "t1": 18.4, "lines": ["THREE COLORS..."], "y": 600, "size": 100, "accent": 0, "bg": "rgba(0,0,0,0.35)" }
+  ],
+  "cta": { "t0": 21.75, "sub": "Original prototype, made from scratch in code" }
+}

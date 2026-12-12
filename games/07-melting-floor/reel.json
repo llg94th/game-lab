@@ -1,0 +1,28 @@
+{
+  "name": "reel-01",
+  "seed": 7,
+  "fps": 30,
+  "music": "arcade",
+  "musicGain": 0.28,
+  "sfxGain": 0.5,
+  "proto": "PROTOTYPE #06",
+  "accent": "#FFD23F",
+  "segments": [
+    { "from": 74.6, "to": 77.8, "note": "hook: level 6, last gem grabbed on a melted maze, floor collapses" },
+    { "from": 0.6, "to": 4.3, "note": "rule: level 1, trail heats up" },
+    { "from": 19.6, "to": 23.4, "note": "level 3 clear, tiles crumbling behind" },
+    { "from": 27.2, "to": 30.2, "note": "level 4: bot hesitates and falls" },
+    { "from": 54.2, "to": 57.8, "note": "level 5 clear" },
+    { "from": 62.8, "to": 65.8, "note": "level 6 fall, 0.9 s melt" },
+    { "from": 42.7, "to": 47.1, "note": "CTA over calm level 4 retry" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 3.1, "lines": ["MELTING FLOOR", "DON'T STAND STILL"], "y": 510, "size": 100, "accent": 0, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 3.3, "t1": 6.8, "lines": ["STAND 1 SECOND...", "THE TILE MELTS"], "y": 510, "size": 80, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 7.0, "t1": 10.6, "lines": ["GRAB EVERY GEM", "BEFORE IT'S GONE"], "y": 510, "size": 80, "accent": 0, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 10.8, "t1": 13.6, "lines": ["HESITATE...", "AND YOU FALL"], "y": 510, "size": 84, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 13.8, "t1": 17.2, "lines": ["EVERY LEVEL", "MELTS FASTER"], "y": 510, "size": 84, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 17.4, "t1": 20.2, "lines": ["0.9 SECONDS.", "NO MERCY."], "y": 510, "size": 90, "accent": 1, "bg": "rgba(0,0,0,0.45)" }
+  ],
+  "cta": { "t0": 20.5, "sub": "Original prototype, made from scratch in code" }
+}

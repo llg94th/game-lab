@@ -1,0 +1,20 @@
+{
+  "name": "reel-02", "seed": 4007, "fps": 30, "music": "chill", "musicGain": 0.34, "sfxGain": 0.8,
+  "proto": "PROTOTYPE #02", "accent": "#FFD23F",
+  "segments": [
+    { "from": 5.9, "to": 8.0, "note": "hook: level 4, four jars go FULL" },
+    { "seed": 3007, "from": 1.6, "to": 6.6, "note": "level 3 for contrast" },
+    { "from": 0.5, "to": 5.0, "note": "level 4: bot draws the two ramps" },
+    { "from": 5.0, "to": 7.6, "speed": 0.5, "note": "slow motion: jars fill" },
+    { "from": 1.5, "to": 6.0, "note": "CTA over level 4 pouring" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 2.1, "lines": ["4 COLORS.", "4 JARS."], "y": 600, "size": 110, "accent": 1, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 2.2, "t1": 4.6, "lines": ["SAND FUNNEL", "Level 3 was easy..."], "y": 600, "size": 80, "accent": 0, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 4.7, "t1": 7.0, "lines": ["THREE STREAMS,", "THREE JARS"], "y": 600, "size": 84, "accent": 1, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 7.2, "t1": 9.6, "lines": ["LEVEL 4:", "A ROCK IN THE MIDDLE"], "y": 600, "size": 84, "accent": 0, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 9.7, "t1": 11.4, "lines": ["TWO RAMPS. GO."], "y": 600, "size": 96, "accent": 0, "bg": "rgba(0,0,0,0.35)" },
+    { "t0": 11.8, "t1": 15.4, "lines": ["SOUND ON..."], "y": 600, "size": 100, "accent": 0, "bg": "rgba(0,0,0,0.35)" }
+  ],
+  "cta": { "t0": 16.9, "sub": "Original prototype, made from scratch in code" }
+}

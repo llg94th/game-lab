@@ -1,0 +1,31 @@
+{
+  "name": "reel-01",
+  "seed": 7,
+  "fps": 30,
+  "music": "chill",
+  "musicGain": 0.3,
+  "sfxGain": 0.55,
+  "proto": "PROTOTYPE #08",
+  "accent": "#FFD23F",
+  "segments": [
+    { "from": 81.2, "to": 83.4, "note": "hook: level 5 retry, reef scrape by 1 px + tight bridge-reef pair" },
+    { "from": 0.4, "to": 6.0, "note": "rule: level 1, reef then bridge" },
+    { "from": 22.4, "to": 24.2, "note": "level 2 scrape" },
+    { "from": 42.0, "to": 44.0, "note": "level 3 bridge then reef (tight)" },
+    { "from": 74.0, "to": 77.6, "note": "level 5 wreck on a reef + SHIPWRECKED" },
+    { "from": 87.0, "to": 89.0, "note": "level 5 retry, tight pair" },
+    { "from": 93.4, "to": 96.6, "note": "harbor: lanterns + fireworks" },
+    { "from": 98.4, "to": 102.4, "note": "CTA over calm start of level 6" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 2.15, "lines": ["MOONPULL", "THE MOON MOVES THE SEA"], "y": 480, "size": 100, "accent": 0, "bg": "rgba(0,0,0,0.4)" },
+    { "t0": 2.25, "t1": 4.9, "lines": ["DRAG THE MOON", "TO MOVE THE TIDE"], "y": 480, "size": 86, "accent": 1, "bg": "rgba(0,0,0,0.4)" },
+    { "t0": 4.95, "t1": 7.75, "lines": ["HIGH TIDE: OVER REEFS", "LOW TIDE: UNDER BRIDGES"], "y": 480, "size": 72, "accent": 1, "bg": "rgba(0,0,0,0.4)" },
+    { "t0": 7.85, "t1": 9.55, "lines": ["FASTER CURRENT"], "y": 480, "size": 90, "accent": 0, "bg": "rgba(0,0,0,0.4)" },
+    { "t0": 9.65, "t1": 11.55, "lines": ["BRIDGE, THEN REEF", "THINK FAST"], "y": 480, "size": 84, "accent": 1, "bg": "rgba(0,0,0,0.4)" },
+    { "t0": 11.7, "t1": 13.6, "lines": ["LEVEL 5", "ONE BAD PULL..."], "y": 480, "size": 90, "accent": 1, "bg": "rgba(0,0,0,0.4)" },
+    { "t0": 15.25, "t1": 17.1, "lines": ["ONE MORE TRY"], "y": 480, "size": 90, "accent": 0, "bg": "rgba(0,0,0,0.4)" },
+    { "t0": 17.3, "t1": 20.3, "lines": ["MADE IT!"], "y": 480, "size": 120, "accent": 0, "bg": "rgba(0,0,0,0.4)" }
+  ],
+  "cta": { "t0": 20.4, "sub": "Original prototype, made from scratch in code" }
+}

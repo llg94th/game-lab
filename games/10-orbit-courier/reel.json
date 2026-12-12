@@ -1,0 +1,29 @@
+{
+  "name": "reel-01",
+  "seed": 7,
+  "fps": 30,
+  "music": "chill",
+  "musicGain": 0.3,
+  "sfxGain": 0.55,
+  "proto": "PROTOTYPE #07",
+  "accent": "#FFD23F",
+  "segments": [
+    { "from": 79.2, "to": 82.0, "note": "hook: level 7, 5 parcels in a row, all delivered" },
+    { "from": 0.4, "to": 4.6, "note": "rule: level 1, release, slingshot, deliver" },
+    { "from": 12.8, "to": 16.8, "note": "level 3: slingshot, then drifts off screen - lost in space" },
+    { "from": 42.6, "to": 45.6, "note": "level 5: out of fuel right next to the last-but-one parcel" },
+    { "from": 59.4, "to": 62.2, "note": "level 5 retry: slingshot into the final delivery" },
+    { "from": 65.0, "to": 68.4, "note": "level 6: moving planets, x4 streak" },
+    { "from": 86.8, "to": 90.9, "note": "CTA over calm level 8 orbiting" }
+  ],
+  "texts": [
+    { "t0": 0.05, "t1": 2.75, "lines": ["GRAVITY PARCEL", "5 DROPS IN A ROW!"], "y": 1560, "size": 92, "accent": 0, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 2.85, "t1": 4.9, "lines": ["TAP TO LET GO", "OF THE ORBIT"], "y": 1560, "size": 84, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 4.9, "t1": 6.9, "lines": ["GRAVITY RINGS", "CATCH YOUR SHIP"], "y": 1560, "size": 84, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 7.1, "t1": 9.5, "lines": ["SLINGSHOT...", "INTO THE VOID"], "y": 1560, "size": 84, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 11.1, "t1": 14.0, "lines": ["OUT OF FUEL.", "SO CLOSE..."], "y": 1560, "size": 88, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 14.1, "t1": 16.7, "lines": ["SLINGSHOT", "FINISH!"], "y": 1560, "size": 92, "accent": 1, "bg": "rgba(0,0,0,0.45)" },
+    { "t0": 16.9, "t1": 20.1, "lines": ["MOVING PLANETS", "LESS FUEL"], "y": 1560, "size": 88, "accent": 1, "bg": "rgba(0,0,0,0.45)" }
+  ],
+  "cta": { "t0": 20.3, "sub": "Original prototype, made from scratch in code" }
+}
